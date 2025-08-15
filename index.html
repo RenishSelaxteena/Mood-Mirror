@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mood Mirror — Daily Mood Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>Mood Mirror</h1>
+      <p class="subtitle">Select how you're feeling — let the mirror reflect a little encouragement.</p>
+    </header>
+
+    <section class="controls" role="region" aria-label="Mood selection">
+      <div class="buttons" id="moodButtons">
+        <button class="mood-btn" data-mood="happy">😊 Happy</button>
+        <button class="mood-btn" data-mood="sad">😔 Sad</button>
+        <button class="mood-btn" data-mood="angry">😠 Angry</button>
+        <button class="mood-btn" data-mood="tired">😴 Tired</button>
+        <button class="mood-btn" data-mood="excited">🤩 Excited</button>
+      </div>
+      <div class="actions">
+        <button id="customQuoteBtn" class="secondary">Set custom quote</button>
+        <button id="resetBtn" class="secondary">Reset custom quotes</button>
+      </div>
+    </section>
+
+    <section class="display" id="display" aria-live="polite">
+      <div class="card">
+        <h2 id="currentMood">How are you feeling?</h2>
+        <p id="currentQuote">Pick a mood to see a quote and watch the background change.</p>
+      </div>
+    </section>
+
+    <footer class="app-footer">
+      <small>Built with ❤️ using HTML, CSS & JavaScript • Your last mood is saved locally</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
